@@ -1,0 +1,30 @@
+{
+  "catalog": "adhoctask",
+  "schema": "companyhouse",
+  "api_base_url": "https://api.company-information.service.gov.uk",
+  "secret_scope": "companies-house-scope",
+  "secret_key": "companies-houes-api-key",
+  "page_size": 100,
+  "companies": [
+    {"company_name": "Shell plc", "company_number": "04366849"},
+    {"company_name": "HSBC Holdings plc", "company_number": "00617987"},
+    {"company_name": "BP p.l.c.", "company_number": "00102498"},
+    {"company_name": "Unilever PLC", "company_number": "00041424"},
+    {"company_name": "Vodafone Group Plc", "company_number": "01833679"},
+    {"company_name": "Barclays PLC", "company_number": "00048839"},
+    {"company_name": "AstraZeneca PLC", "company_number": "02723534"},
+    {"company_name": "The Sage Group plc", "company_number": "02231246"},
+    {"company_name": "Greggs plc", "company_number": "00502851"},
+    {"company_name": "Bellway plc", "company_number": "01372603"},
+    {"company_name": "Renishaw plc", "company_number": "01106260"},
+    {"company_name": "Pennon Group plc", "company_number": "02366640"},
+    {"company_name": "Severn Trent plc", "company_number": "02366619"},
+    {"company_name": "IMI plc", "company_number": "00714275"},
+    {"company_name": "Balfour Beatty plc", "company_number": "00395826"},
+    {"company_name": "Drax Group plc", "company_number": "05562053"},
+    {"company_name": "Telecom Plus plc", "company_number": "03263464"},
+    {"company_name": "Centrica plc", "company_number": "03033654"},
+    {"company_name": "NCC Group plc", "company_number": "04627044"},
+    {"company_name": "J Sainsbury plc", "company_number": "00185647"}
+  ]
+}
